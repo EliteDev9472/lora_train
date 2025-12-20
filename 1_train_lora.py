@@ -22,7 +22,7 @@ TRAIN_FILE = os.getenv("TRAIN_FILE", "train.jsonl")
 OUTPUT_DIR = os.getenv("OUTPUT_DIR", "./qlora_explain_mode")
 
 MAX_LEN = 512
-NUM_EPOCHS = 2
+NUM_EPOCHS = 1
 LR = 2e-4
 
 BATCH_SIZE = 1
