@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 import torch
 from transformers import AutoModelForCausalLM
-orig = AutoModelForCausalLM.from_pretrained("../models/base/Affine-Miller777").cuda().eval()
+orig = AutoModelForCausalLM.from_pretrained("./models/").cuda().eval()
 new  = AutoModelForCausalLM.from_pretrained("./models_improved").cuda().eval()
 total = 0.0
 for (n1,p1),(n2,p2) in zip(orig.state_dict().items(), new.state_dict().items()):
